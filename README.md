@@ -84,7 +84,10 @@ src="https://readme-typing-svg.demolab.com/?lines=Cybersecurity+Student;Ethical+
 
 <a href="https://tryhackme.com/p/sarimkamal16">
 <img src="https://tryhackme-badges.s3.amazonaws.com/sarimkamal016.png" alt="TryHackMe Badge">
-</a>
+</a>  
+
+<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/acc05e91-8f6f-4960-b9bc-e21a10a15a19" />
+
 
 ---
 
